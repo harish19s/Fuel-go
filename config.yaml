@@ -1,0 +1,24 @@
+AppName: saree management
+AppEnv: development
+
+
+HttpUrl: 127.0.0.1
+HttpPort: 8000
+HttpAllowedOrigins: "*"
+loglevel: info
+
+DBConnection: postgres
+DBHost: localhost
+DBPort: 5433
+DBdatabase: project
+DBUsername: postgres
+DBPassword: dop123*
+
+
+RedisServer: localhost:6379
+RedisPassword: 
+
+TokenSymmetricKey: 12345678901234567890123456789012
+TokenDuration: 15m
+ShutDownTime: 1ms
+ShutDowntype: 
